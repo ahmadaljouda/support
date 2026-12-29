@@ -63,7 +63,7 @@ exit
 
 ### Local data
 
-Keep `.env`, tracking codes and uploaded images private. Ticket records live in PostgreSQL. Images are stored under `storage/app/public/tickets` and served through the authenticated staff route. Do not expose that directory with a public storage link. For production, move attachments to private storage and review staff permissions.
+Keep `.env`, tracking codes and uploaded images private. Ticket records live in PostgreSQL. Images are stored under `storage/app/public/tickets` and served through the authenticated staff route. Do not expose that directory with a public storage link. For production, move attachments to private storage  staff permissions.
 
 ## API
 
